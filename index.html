@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeu de mémorisation - Chiffres</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1 class="app-title">Jeu de Mémorisation</h1>
+      <p class="app-subtitle">Appuie sur <strong>Démarrer</strong> pour voir la séquence de chiffres.</p>
+    </header>
+
+    <div class="card-glass">
+      <div id="sequence" class="sequence-display">—</div>
+    </div>
+
+    <div class="controls-panel">
+      <div class="settings-row">
+        <div class="level-group">
+          <label for="levelSelect" class="input-label">Difficulté</label>
+          <div class="select-wrapper">
+            <select id="levelSelect" title="Choisir la difficulté">
+              <option value="3">Facile (3 chiffres)</option>
+              <option value="5" selected>Moyen (5 chiffres)</option>
+              <option value="7">Difficile (7 chiffres)</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="auto-label">
+          <input id="autoProgress" type="checkbox" title="Progression automatique"> 
+          <span>Progression automatique</span>
+        </label>
+      </div>
+
+      <div class="action-row">
+        <button id="startBtn" class="btn btn-primary">Démarrer</button>
+      </div>
+
+      <div class="answer-row">
+        <input id="answer" type="text" class="input-field" placeholder="Écris la séquence ici" disabled>
+        <button id="submitBtn" class="btn btn-secondary" disabled>Valider</button>
+      </div>
+    </div>
+
+    <div id="message" class="message"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
